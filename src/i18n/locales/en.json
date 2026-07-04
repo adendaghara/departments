@@ -1,0 +1,81 @@
+{
+  "sidebar": {
+    "title": "HR System",
+    "subtitle": "Human Resources Management",
+    "menuLabel": "Main Menu",
+    "dashboard": "Dashboard",
+    "departments": "Departments",
+    "employees": "Employees",
+    "reports": "Reports"
+  },
+  "header": {
+    "home": "Home",
+    "dark": "Dark",
+    "light": "Light"
+  },
+  "departments": {
+    "title": "Departments",
+    "subtitle": "Manage company departments and data",
+    "addBtn": "Add Department",
+    "totalDepts": "Total Departments",
+    "totalEmps": "Total Employees",
+    "avgEmps": "Avg Employees / Dept",
+    "col_num": "#",
+    "col_nameAr": "Arabic Name",
+    "col_nameEn": "English Name",
+    "col_manager": "Manager",
+    "col_empCount": "Employees",
+    "col_achievement": "Achievement",
+    "col_actions": "Actions",
+    "edit": "Edit",
+    "delete": "Delete",
+    "noRows": "No departments added yet",
+    "loading": "Loading data..."
+  },
+  "dialog": {
+    "addTitle": "Add New Department",
+    "editTitle": "Edit Department",
+    "addSub": "Enter the new department details",
+    "editSub": "Editing data for",
+    "nameAr": "Arabic Name",
+    "nameAr_ph": "e.g. Human Resources (Arabic)",
+    "nameEn": "English Name",
+    "nameEn_ph": "e.g. Human Resources",
+    "manager": "Manager Name",
+    "manager_ph": "e.g. John Smith",
+    "cancel": "Cancel",
+    "save": "💾 Save Changes",
+    "add": "✚ Add Department",
+    "err_nameAr": "Arabic department name is required",
+    "err_nameEn": "English department name is required",
+    "err_manager": "Manager name is required"
+  },
+  "confirm": {
+    "title": "Confirm Delete",
+    "msg": "Are you sure you want to delete",
+    "warning": "⚠️ This action cannot be undone",
+    "cancel": "Cancel",
+    "confirm": "🗑 Delete Permanently"
+  },
+  "toast": {
+    "addSuccess": "Department added successfully ✓",
+    "editSuccess": "Department updated successfully ✓",
+    "deleteSuccess": "Department deleted successfully ✓",
+    "error": "An error occurred, please try again",
+    "deleteError": "An error occurred while deleting"
+  },
+  "login": {
+    "title": "Welcome Back",
+    "subtitle": "Sign in to continue",
+    "username": "Username",
+    "username_ph": "Enter your username",
+    "password": "Password",
+    "password_ph": "Enter your password",
+    "btn": "Sign In",
+    "loading": "Verifying...",
+    "err_username": "Username is required",
+    "err_password": "Password is required",
+    "err_invalid": "Invalid username or password",
+    "err_server": "An error occurred, please try again"
+  }
+}
